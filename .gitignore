@@ -1,0 +1,182 @@
+# ========================================
+# ECOTEXT DATABASE - GITIGNORE
+# ========================================
+
+# ========================================
+# ARQUIVOS SQLITE
+# ========================================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ========================================
+# IDEs E EDITORES
+# ========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ, WebStorm, DataGrip)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ========================================
+# SISTEMA OPERACIONAL
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ========================================
+# ARQUIVOS TEMPORÁRIOS
+# ========================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*_backup
+*_old
+*~
+
+# ========================================
+# LOGS
+# ========================================
+*.log
+logs/
+*.log.*
+
+# ========================================
+# NODE.JS (caso integre com backend futuro)
+# ========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ========================================
+# PYTHON (caso use scripts Python)
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# ========================================
+# AMBIENTES E CONFIGURAÇÕES
+# ========================================
+.env
+.env.local
+.env.*.local
+config.local.*
+secrets.*
+
+# ========================================
+# BUILD E DIST
+# ========================================
+dist/
+build/
+out/
+target/
+
+# ========================================
+# ARQUIVOS DE TESTE
+# ========================================
+coverage/
+.nyc_output/
+*.test.db
+test-results/
+
+# ========================================
+# DOCUMENTAÇÃO GERADA
+# ========================================
+docs/_build/
+site/
+
+# ========================================
+# COMPRESSÕES E ARQUIVOS GRANDES
+# ========================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Exceções: manter ZIP final do projeto
+!ecotext-database-final.zip
+
+# ========================================
+# SEGURANÇA
+# ========================================
+*.key
+*.pem
+*.cert
+*.crt
+credentials.*
+private/
+
+# ========================================
+# FIM DO GITIGNORE
+# ========================================
